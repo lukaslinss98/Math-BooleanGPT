@@ -1,0 +1,77 @@
+small model:
+depth=3 success: 218, total: 406, success rate: 0.5369458128078818
+depth=2 success: 37, total: 60, success rate: 0.6166666666666667
+depth=1 success: 1, total: 5, success rate: 0.2
+Success Rate: 0.5435244161358811
+
+medium model:
+depth=3 success: 246, total: 406, success rate: 0.6059113300492611
+depth=2 success: 47, total: 60, success rate: 0.7833333333333333
+depth=1 success: 3, total: 5, success rate: 0.6
+Success Rate: 0.6284501061571125
+
+large model:
+depth=3 success: 266, total: 406, success rate: 0.6551724137931034
+depth=2 success: 55, total: 60, success rate: 0.9166666666666666
+depth=1 success: 4, total: 5, success rate: 0.8
+Success Rate: 0.6900212314225053
+
+xl model:
+depth=3 success: 399, total: 406, success rate: 0.9827586206896551
+depth=2 success: 59, total: 60, success rate: 0.9833333333333333
+depth=1 success: 5, total: 5, success rate: 1.0
+Success Rate: 0.9830148619957537
+
+-------------------------------------------------------------------
+baseline:
+depth=3 success: 191, total: 407, success rate: 0.4692874692874693
+depth=2 success: 30, total: 59, success rate: 0.5084745762711864
+depth=1 success: 3, total: 5, success rate: 0.6
+Success Rate: 0.47558386411889597
+
+small model:
+depth=3 success: 226, total: 407, success rate: 0.5552825552825553
+depth=2 success: 34, total: 59, success rate: 0.576271186440678
+depth=1 success: 2, total: 5, success rate: 0.4
+Success Rate: 0.5562632696390658
+
+medium model:
+depth=3 success: 266, total: 407, success rate: 0.6535626535626535
+depth=2 success: 57, total: 59, success rate: 0.9661016949152542
+depth=1 success: 3, total: 5, success rate: 0.6
+Success Rate: 0.692144373673036
+
+large model:
+depth=3 success: 397, total: 407, success rate: 0.9754299754299754
+depth=2 success: 59, total: 59, success rate: 1.0
+depth=1 success: 4, total: 5, success rate: 0.8
+Success Rate: 0.9766454352441614
+
+xl model:
+depth=3 success: 401, total: 407, success rate: 0.9852579852579852
+depth=2 success: 59, total: 59, success rate: 1.0
+depth=1 success: 5, total: 5, success rate: 1.0
+Success Rate: 0.9872611464968153
+
+-----------------------------------------------------------------
+CE Weights comparison on large model
+uniform:
+depth=3 success: 258, total: 407, success rate: 0.6339066339066339
+depth=2 success: 55, total: 59, success rate: 0.9322033898305084
+depth=1 success: 5, total: 5, success rate: 1.0
+Success Rate: 0.6751592356687898
+5x:
+depth=3 success: 321, total: 407, success rate: 0.7886977886977887
+depth=2 success: 58, total: 59, success rate: 0.9830508474576272
+depth=1 success: 5, total: 5, success rate: 1.0
+Success Rate: 0.8152866242038217
+10x:
+depth=3 success: 363, total: 407, success rate: 0.8918918918918919
+depth=2 success: 58, total: 59, success rate: 0.9830508474576272
+depth=1 success: 5, total: 5, success rate: 1.0
+Success Rate: 0.9044585987261147
+20x:
+depth=3 success: 397, total: 407, success rate: 0.9754299754299754
+depth=2 success: 59, total: 59, success rate: 1.0
+depth=1 success: 4, total: 5, success rate: 0.8
+Success Rate: 0.9766454352441614

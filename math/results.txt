@@ -1,0 +1,80 @@
+small model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 22, total: 260, success rate: 0.08461538461538462
+operation= -, success: 11, total: 261, success rate: 0.0421455938697318
+operation= /, success: 161, total: 260, success rate: 0.6192307692307693
+operation= *, success: 37, total: 113, success rate: 0.3274336283185841
+Total Success Rate: 0.25838926174496646
+
+medium model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 242, total: 260, success rate: 0.9307692307692308
+operation= -, success: 230, total: 261, success rate: 0.8812260536398467
+operation= /, success: 228, total: 260, success rate: 0.8769230769230769
+operation= *, success: 90, total: 113, success rate: 0.7964601769911505
+Total Success Rate: 0.883668903803132
+
+medium model - curriculum learning - char_tokenizer:
+operation= +, success: 172, total: 260, success rate: 0.6615384615384615
+operation= -, success: 161, total: 261, success rate: 0.6168582375478927
+operation= /, success: 217, total: 260, success rate: 0.8346153846153846
+operation= *, success: 55, total: 113, success rate: 0.48672566371681414
+Total Success Rate: 0.6767337807606264
+
+large model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 252, total: 260, success rate: 0.9692307692307692
+operation= -, success: 246, total: 261, success rate: 0.9425287356321839
+operation= /, success: 237, total: 260, success rate: 0.9115384615384615
+operation= *, success: 92, total: 113, success rate: 0.8141592920353983
+Total Success Rate: 0.9250559284116331
+
+large model - curriculum learning - np_tokenizer(no-padding):
+operation= +, success: 206, total: 260, success rate: 0.7923076923076923
+operation= -, success: 192, total: 261, success rate: 0.735632183908046
+operation= /, success: 222, total: 260, success rate: 0.8538461538461538
+operation= *, success: 61, total: 113, success rate: 0.5398230088495575
+Total Success Rate: 0.761744966442953
+
+large model - curriculum learning - char_tokenizer:
+operation= +, success: 188, total: 260, success rate: 0.7230769230769231
+operation= -, success: 188, total: 261, success rate: 0.7203065134099617
+operation= /, success: 223, total: 260, success rate: 0.8576923076923076
+operation= *, success: 43, total: 113, success rate: 0.3805309734513274
+Total Success Rate: 0.7181208053691275
+
+xl model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 256, total: 260, success rate: 0.9846153846153847
+operation= -, success: 239, total: 261, success rate: 0.9157088122605364
+operation= /, success: 238, total: 260, success rate: 0.9153846153846154
+operation= *, success: 87, total: 113, success rate: 0.7699115044247787
+Total Success Rate: 0.9172259507829977
+
+------------------------------------------------------------------------
+small model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 22, total: 260, success rate: 0.08461538461538462
+operation= -, success: 9, total: 261, success rate: 0.034482758620689655
+operation= /, success: 164, total: 260, success rate: 0.6307692307692307
+operation= *, success: 37, total: 113, success rate: 0.3274336283185841
+Total Success Rate: 0.2595078299776286
+
+medium model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 248, total: 260, success rate: 0.9538461538461539
+operation= -, success: 231, total: 261, success rate: 0.8850574712643678
+operation= /, success: 216, total: 260, success rate: 0.8307692307692308
+operation= *, success: 90, total: 113, success rate: 0.7964601769911505
+Total Success Rate: 0.8780760626398211
+
+large model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 251, total: 260, success rate: 0.9653846153846154
+operation= -, success: 241, total: 261, success rate: 0.9233716475095786
+operation= /, success: 232, total: 260, success rate: 0.8923076923076924
+operation= *, success: 95, total: 113, success rate: 0.8407079646017699
+Total Success Rate: 0.9161073825503355
+
+xl model - curriculum learning - np_tokenizer(padding):
+operation= +, success: 259, total: 260, success rate: 0.9961538461538462
+operation= -, success: 236, total: 261, success rate: 0.9042145593869731
+operation= /, success: 241, total: 260, success rate: 0.926923076923077
+operation= *, success: 96, total: 113, success rate: 0.8495575221238938
+Total Success Rate: 0.930648769574944
+
+
+
