@@ -75,3 +75,14 @@ depth=3 success: 397, total: 407, success rate: 0.9754299754299754
 depth=2 success: 59, total: 59, success rate: 1.0
 depth=1 success: 4, total: 5, success rate: 0.8
 Success Rate: 0.9766454352441614
+
+-----------------------------------------------------------------
+2026-08-17 - post-refactor regression run (python -m final.boolean.evaluation,
+seeded torch.manual_seed(1337), committed xl weights model_weights_part2.pth):
+depth=3 success: 375, total: 407, success rate: 0.9213759213759214
+depth=2 success: 55, total: 59, success rate: 0.9322033898305084
+depth=1 success: 5, total: 5, success rate: 1.0
+Success Rate: 0.9235668789808917
+Note: the original pre-refactor evaluation script produces this exact same
+number against the committed weights - the 0.983/0.987 xl rows above do not
+reproduce with the current checkpoint/test set and predate it.

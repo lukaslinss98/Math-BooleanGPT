@@ -1,21 +1,12 @@
 import torch
 
-from final.decoder_encoder import create_encoder_decoder
-from final.math.math_gpt import GPTLanguageModel
+from final.math.checkpoint import load_checkpoint
 from final.math.util.tokenizer import get_tokenizer
 
 if __name__ == '__main__':
 
-    device = 'mps' if torch.backends.mps.is_available() else 'cpu'
-
-    model = GPTLanguageModel()
-    state_dictionary = torch.load('model_weights_part1.pth', map_location=device)
-    model.load_state_dict(state_dict=state_dictionary)
-    model.to(device)
-    model.eval()
+    model, _, encode, decode, device = load_checkpoint()
     tokenizer = get_tokenizer(type='number-position')
-
-    encode, decode = create_encoder_decoder(vocabulary=(torch.load('math_vocab.pt')))
     running = True
 
     while running:
@@ -39,5 +30,5 @@ if __name__ == '__main__':
 
             result = ''.join(result)
             print(result)
-        except KeyboardInterrupt:
+        except (KeyboardInterrupt, EOFError):
             running = False

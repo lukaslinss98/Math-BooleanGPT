@@ -78,3 +78,11 @@ Total Success Rate: 0.930648769574944
 
 
 
+-----------------------------------------------------------------
+2026-08-17 - post-refactor regression run (python -m final.math.evaluation,
+seeded torch.manual_seed(1337), committed xl weights model_weights_part1.pth):
+operation= +, success: 257, total: 260, success rate: 0.9884615384615385
+operation= -, success: 248, total: 261, success rate: 0.9501915708812261
+operation= /, success: 238, total: 260, success rate: 0.9153846153846154
+operation= *, success: 93, total: 113, success rate: 0.8230088495575221
+Total Success Rate: 0.9351230425055929
